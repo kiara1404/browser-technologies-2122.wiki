@@ -44,7 +44,10 @@ Overall, de website van Airbnb is goed te navigeren met het toetsenbord.
 
 
 ## LocalStorage
-
+### Wat is local storage
+### Wat kan je met local storage
+### Wat zijn de voor -en nadelen van local storage?
+### Wat gebeurd er als local storage niet niet werkt?
 
 
 
