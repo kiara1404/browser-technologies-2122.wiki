@@ -36,8 +36,8 @@ Het navigeren door de website gaat erg makkelijk met de `TAB` en ``SHIFT` + `TAB
 Overall, de website van Airbnb is goed te navigeren met het toetsenbord.
 
 <img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2011.58.35.png?raw=true" width="800px">
-<img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2012.02.32.png?raw=true" width="800px">
-<img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2012.03.20.png?raw=true" width="800px">
+<img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2012.02.32.png?raw=true" width="400px">
+<img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2012.03.20.png?raw=true" width="400px">
 
 
 
