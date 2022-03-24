@@ -45,12 +45,26 @@ Overall, de website van Airbnb is goed te navigeren met het toetsenbord.
 
 ## LocalStorage
 ### Wat is local storage
-### Wat kan je met local storage
+Local storage is een deel van de Web Storage API. het slaat data lokaal op de gebruikers computer op. (duh, logisch! 🤓) Deze data wordt voor onbeperkte tijd opgeslagen en verdwijnt ook niet wanneer je de browser afsluit. Zodra je de website dan weer bezoekt, wordt data uit de local storage gehaald en getoond( o.i.d.).
+In principe is local storage één groot JavaScript object waarin je data kan toevoegen of uitlezen.
+
 ### Wat zijn de voor -en nadelen van local storage?
+Voordelen:
+* Local storage is pure JavaScript. Het is dus niet afhankelijk van een gecompliceerde web server.
+* Het heeft een opslag limiet zoals cookies. Cookies kunnen maar ongeveer 4kb aan data opslaan terwijl local storage limiet is 5mb.
+
+Nadelen
+* Het kan alleen string format data opslaan.
+* Het werkt synchronisch. Dit betekent dat elke operatie één voor één wordt uitgevoerd. Als je een grote applicatie hebt, wordt deze erg traag als je local storage veel gebruikt.
+* Er is geen data protection. Alle code op je browser heeft toegang tot je local storage. 
 ### Wat gebeurd er als local storage niet niet werkt?
+
+Ik heb mijn cookies uitgeschakeld en dan kunnen websites dus niet bij de local storage. Dus dan is de local storage leeg. Toen ik deze weer inschakelde, verscheen er direct na een reload data in de local storage. 
+<img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2013.23.21.png?raw=true" width="800">
 
 
 
 #### Bronnen
 * https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html
 * https://aally.app/en/blog/test-the-accessibility-of-your-website-keyboard-navigation/
+* https://www.rdegges.com/2018/please-stop-using-local-storage/
