@@ -32,6 +32,9 @@ Waar moet je op letten als je gaat testen op keyboard accessibility van een webs
 * Kan je interactieve elementen gebruiken met `ENTER` of `SPATIE`
 * Kan je makkelijk door een formulier navigeren en deze ook versturen?
 
+Het navigeren door de website gaat erg makkelijk met de `TAB` toets. Er is zelfs een `Jump to content` knop.
+
+<img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2011.58.35.png?raw=true" width="800px">
 
 
 
