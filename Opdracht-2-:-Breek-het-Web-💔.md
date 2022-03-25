@@ -46,7 +46,7 @@ Overall, de website van Airbnb is goed te navigeren met het toetsenbord.
 ## LocalStorage
 ### Wat is local storage
 Local storage is een deel van de Web Storage API. het slaat data lokaal op de gebruikers computer op. (duh, logisch! 🤓) Deze data wordt voor onbeperkte tijd opgeslagen en verdwijnt ook niet wanneer je de browser afsluit. Zodra je de website dan weer bezoekt, wordt data uit de local storage gehaald en getoond( o.i.d.).
-In principe is local storage één groot JavaScript object waarin je data kan toevoegen of uitlezen.
+In principe is local storage één groot JavaScript object waarin je data kan toevoegen, uitlezen of verwijderen.
 
 ### Wat zijn de voor -en nadelen van local storage?
 Voordelen:
