@@ -18,7 +18,7 @@ Hoe navigeer je eigenlijk zonder muis of touch? [WebAIM](https://webaim.org/tech
 |`ESC` |Sluit venster|
 
 Er zijn ook nog een paar punten waar web developers op moeten letten willen zij dat hun website accessible is;
-  Navigatie volgorde.
+* Navigatie volgorde.
 *  Jump to content.
  Tegenwoordig hebben websites een 'Jump to content' knop wanneer de website genavigeerd wordt met het toetsenbord.
 *  Descriptive links. Het is belangrijk voor gebruikers die gebruik maken van screen readers om de knoppen van jouw website een duidelijke benaming te geven zodat zij weten wat er geactiveerd wordt wanneer zij op een knop klikken. `Klik hier` geeft helemaal geen informatie aan de gebruiker. 
