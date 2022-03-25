@@ -11,8 +11,6 @@ Hoe navigeer je eigenlijk zonder muis of touch? [WebAIM](https://webaim.org/tech
 | `TAB` + `SHIFT`   | Terug navigeren        | |
 | `ENTER`/`SPATIE` | Items selecteren of klikken| |
 | `ENTER`/ `SPATIE`| Button| |
-|`control` + `TAB`|navigeer tussen tabbladen (Mac/Chrome)|
-|`fn` + `TAB`|Jump to content|
 | `SPATIE`| Checkbox| |
 | `↑`/`↓` of  `→`/`←` Om door de verschillende opties te navigeren.| Radiobuttons| |
 | `↑`/`↓` om door verschillende items te navigeren. `SPATIE` voor alle opties zichtbaar| Select menu| Je kan ook een letter typen, dan krijg je de items met die letters eerst  |
