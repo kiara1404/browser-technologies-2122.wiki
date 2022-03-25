@@ -32,7 +32,7 @@ Waar moet je op letten als je gaat testen op keyboard accessibility van een webs
 * Kan je interactieve elementen gebruiken met `ENTER` of `SPATIE`
 * Kan je makkelijk door een formulier navigeren en deze ook versturen?
 
-Het navigeren door de website gaat erg makkelijk met de `TAB` en ``SHIFT` + `TAB` toets. Er is zelfs een `Jump to content` knop. De focus state is naar mijn mening niet duidelijk genoeg. Er verschijnt alleen een zwarte border om het element heen. Inloggen en navigeren door filters ging ook erg makkelijk met het toetsenbord.
+Het navigeren door de website gaat erg makkelijk met de `TAB` en `SHIFT` + `TAB` toets. Er is zelfs een `Jump to content` knop. De focus state is naar mijn mening niet duidelijk genoeg. Er verschijnt alleen een zwarte border om het element heen. Inloggen en navigeren door filters ging ook erg makkelijk met het toetsenbord.
 Overall, de website van Airbnb is goed te navigeren met het toetsenbord.
 
 <img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2011.58.35.png?raw=true" width="800px">
