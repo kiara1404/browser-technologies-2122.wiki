@@ -10,7 +10,7 @@ Hoe navigeer je eigenlijk zonder muis of touch? [WebAIM](https://webaim.org/tech
 | `TAB`     | Navigeren door elementen       |Belangrijk hierbij is dat de focus state duidelijk aangegeven wordt |
 | `TAB` + `SHIFT`   | Terug navigeren        | |
 | `ENTER`/`SPATIE` | Items selecteren of klikken| |
-| `ENTER`/ `SPATIE`| Button| ARIA role="button" <!-- ARIA roles --> |
+| `ENTER`/ `SPATIE`| Button| |
 | `SPATIE`| Checkbox| |
 | `↑`/`↓` of  `→`/`←` Om door de verschillende opties te navigeren.| Radiobuttons| |
 | `↑`/`↓` om door verschillende items te navigeren. `SPATIE` voor alle opties zichtbaar| Select menu| Je kan ook een letter typen, dan krijg je de items met die letters eerst  |
