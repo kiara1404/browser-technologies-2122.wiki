@@ -51,13 +51,22 @@ In principe is local storage één groot JavaScript object waarin je data kan to
 ### Wat zijn de voor -en nadelen van local storage?
 Voordelen:
 * Local storage is pure JavaScript. Het is dus niet afhankelijk van een gecompliceerde web server.
-* Het heeft een opslag limiet zoals cookies. Cookies kunnen maar ongeveer 4kb aan data opslaan terwijl local storage limiet is 5mb.
+* Het heeft een opslag limiet zoals cookies. Cookies kunnen maar ongeveer 4kb aan data opslaan terwijl local storage limiet ongeveer is 5mb per domein.
 
 Nadelen
 * Het kan alleen string format data opslaan.
 * Het werkt synchronisch. Dit betekent dat elke operatie één voor één wordt uitgevoerd. Als je een grote applicatie hebt, wordt deze erg traag als je local storage veel gebruikt.
 * Er is geen data protection. Alle code op je browser heeft toegang tot je local storage. 
-### Wat gebeurd er als local storage niet niet werkt?
+### Wat gebeurd er als local storage vol is?
+
+Antwoord van [stackOverflow](https://stackoverflow.com/questions/13567509/what-happens-when-localstorage-is-full)
+When you try to store data in localStorage, the browser checks whether there's enough remaining space for the current domain. If yes:
+
+The data is stored, overwriting values if an identical key already exists.
+If no:
+
+The data is not stored and no existing data is overwritten.
+`A QUOTA_EXCEEDED_ERR exception` is thrown.
 
 Ik heb mijn cookies uitgeschakeld en dan kunnen websites dus niet bij de local storage. Dus dan is de local storage leeg. Toen ik deze weer inschakelde, verscheen er direct na een reload data in de local storage. 
 <img src="https://github.com/kiara1404/browser-technologies-2122/blob/main/wiki%20img/Screenshot%202022-03-24%20at%2013.23.21.png?raw=true" width="800">
@@ -68,3 +77,4 @@ Ik heb mijn cookies uitgeschakeld en dan kunnen websites dus niet bij de local s
 * https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html
 * https://aally.app/en/blog/test-the-accessibility-of-your-website-keyboard-navigation/
 * https://www.rdegges.com/2018/please-stop-using-local-storage/
+* https://stackoverflow.com/questions/13567509/what-happens-when-localstorage-is-full
